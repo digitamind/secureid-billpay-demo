@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-securepay-50: #eef3fb;
+  --color-securepay-100: #dbe5f6;
+  --color-securepay-200: #b7cbec;
+  --color-securepay-300: #8eaadf;
+  --color-securepay-400: #5e82cf;
+  --color-securepay-500: #355bbb;
+  --color-securepay-600: #163171;
+  --color-securepay-700: #122a63;
+  --color-securepay-800: #0e214d;
+  --color-securepay-900: #0a1838;
+}
+
+body {
+  @apply min-h-screen text-zinc-900 antialiased;
+  background:
+    radial-gradient(1100px 500px at 50% -10%, #dbe5f6 0%, rgba(219, 229, 246, 0) 60%),
+    #f4f5f8;
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 0.25s ease-out both;
+}
